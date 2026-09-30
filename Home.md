@@ -10,13 +10,13 @@ This GitHub Wiki is mainly for technical information, configuration, resource pa
 
 | Page | What it covers |
 | --- | --- |
-| [Custom Skin Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Skin-Textures) | Clothing, hairstyles, and custom eye textures |
-| [Skin Editor and Library](https://github.com/Luke100000/minecraft-comes-alive/wiki/Skin-Editor) | Creating, previewing, and sharing clothing and hairstyles in game |
-| [Config](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config) | MCA configuration options |
+| [Custom Skin Textures](https://github.com/AncientKira21/mcarem/wiki/Custom-Skin-Textures) | Clothing, hairstyles, and custom eye textures |
+| [Skin Editor and MCAR (MCA Reborn) Library](https://github.com/Luke100000/minecraft-comes-alive/wiki/Skin-Editor) | Creating, previewing, and sharing clothing and hairstyles online in-game |
+| [Config](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config) | MCArem configuration options |
 | [Dialogues](https://github.com/Luke100000/minecraft-comes-alive/wiki/Dialogues) | Custom dialogue data |
 | [Gifts](https://github.com/Luke100000/minecraft-comes-alive/wiki/Gifts) | Custom gift values and gift data |
 | [Compatibility](https://github.com/Luke100000/minecraft-comes-alive/wiki/Compatibility) | Built-in compatibility resources and known mod conflicts |
-| [Modding](https://github.com/Luke100000/minecraft-comes-alive/wiki/Modding) | Installing MCA and choosing the correct Minecraft version and loader |
+| [Modding](https://github.com/Luke100000/minecraft-comes-alive/wiki/Modding) | Installing MCArem and choosing the correct Minecraft version and loader |
 
 # FAQ
 
