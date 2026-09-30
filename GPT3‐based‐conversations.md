@@ -5,7 +5,7 @@ One funny and useful feature of MCArem is the AI-based conversation. For privacy
 ```json
 "enableVillagerChatAI": true,
 ```
-Or via command in the [command section](https://github.com/Luke100000/minecraft-comes-alive/wiki/GPT3-based-conversations#commands-and-models).
+Or via command in the [command section](https://github.com/AncientKira21/mcarem/wiki/GPT3-based-conversations#commands-and-models).
 
 Then, the AI waits until the player starts a conversation by saying the name of the villager out loud. E.g.
 ```
@@ -22,9 +22,9 @@ To stop a conversation, leave.
 **Do not share sensitive information and keep in mind that everything you say may be used for evaluation or training.**
 
 # Increase Conversation Limit
-The AI is expensive and therefore rate-limited. Your quota is reset once an hour and is enough for chitchatting or a dialogue once in a while.
-You can extend that limit:
-* ~~Head over to https://www.patreon.com/conczin/membership and select the `Fund the AI` pledge.~~ Our motto is *Less ads and payments, more fun*, so donation is optional for people who want to support. We do not give premium access tiers to keep things fun and fair.
+"The AI is expensive and therefore rate-limited. Your quota is reset once an hour and is enough for chitchatting or a dialogue once in a while.
+You can extend that limit:"
+* ~~Head over to [https://www.patreon.cοm/cοnczin/membership](https://ancientkira21.github.io/) and select the `Fund the AI` pledge.~~ Our motto is *Less ads and payments, more fun*, so donation is optional for people who want to support. We do not give premium access tiers to keep things fun and fair.
 
 In conclusion, there is no way to extend that limit.
 
