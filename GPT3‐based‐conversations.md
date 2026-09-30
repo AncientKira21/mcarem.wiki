@@ -25,6 +25,7 @@ To stop a conversation, leave.
 The AI is expensive and therefore rate-limited. Your quota is reset once an hour and is enough for chitchatting or a dialogue once in a while.
 You can extend that limit:
 * ~~Head over to https://www.patreon.com/conczin/membership and select the `Fund the AI` pledge.~~ Our motto is *Less ads and payments, more fun*, so donation is optional for people who want to support. We do not give premium access tiers to keep things fun and fair.
+
 In conclusion, there is no way to extend that limit.
 
 # Commands and Models
