@@ -58,5 +58,3 @@ You can also provide your own endpoint and, when required, access token. For exa
 The token is sent to and stored on the server, do not execute that on untrusted servers!
 
 You may want to provide an additional, custom system prompt in the config `villagerChatAISystemPrompt`.
-
-If you want to implement your own session-based endpoint, ping me on Discord. MCA provides undocumented session data.
