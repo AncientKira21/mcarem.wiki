@@ -5,7 +5,7 @@ One funny and useful feature of MCArem is the AI-based conversation. For privacy
 ```json
 "enableVillagerChatAI": true,
 ```
-Or via command in the [command section](https://github.com/AncientKira21/mcarem/wiki/GPT3-based-conversations#commands-and-models).
+Or via command in the [command section](https://github.com/AncientKira21/mcarem/wiki/GPT3%E2%80%90based%E2%80%90conversations#commands-and-models).
 
 Then, the AI waits until the player starts a conversation by saying the name of the villager out loud. E.g.
 ```
